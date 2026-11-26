@@ -1,0 +1,21 @@
+# Visual aids by viewer task
+
+Match evidence → viewer task → encoding. Use a table for exact lookups; for comparisons prioritize position or length on a common scale. An arrow needs its own evidence and a defined meaning: “flows to”, “followed by”, “associated with”, “supports” or “assumes”.
+
+| Viewer task | Choose / minimum data | Prevent |
+|---|---|---|
+| Compare magnitudes or rank | Baseline-aligned bars for same-unit categories; dot plot for many categories; paired dots or grouped bars for paired measures | Use zero for length-encoded bars. With unlike units use a table, small multiples, or explicit normalization to a meaningful baseline. |
+| Read trend or timing | Line for ordered dated observations; timeline for discrete milestones | Keep dates/spacing; leave gaps for missing observations and distinguish projections. |
+| Read composition | Stacked bars on native units if totals matter, 100% stacks for proportions with a documented whole | Name denominators, missing categories, residuals and rounding; align for exact comparisons. |
+| Read relationship | Scatter for paired numeric observations; labeled relation graph for qualitative ties (simple manifest type: relation_graph) | Avoid inferring causation from slope; specify edge roles, annotate hypothesized edges. |
+| Read distribution or uncertainty | Histogram/dots for observations; dot + interval for an estimate; forest plot for compatible findings | Label sample size, bins, interval type and no-effect value (difference=0, ratio=1). Do not pool incompatible outcomes. |
+| Follow process or decision | Flowchart with verb-noun steps, explicit branching rules, lanes if ownership matters | Preserve branches and exits. Use constant edge width where there is no quantity. |
+| Follow proof or debate | Dependency map for results or argument map with labeled support/objection edges | Do not use line weight as evidence strength or treat logical dependence as estimated causality. |
+| Follow volumes between stages | Sankey for known nonnegative flows in one unit and population/window (simple manifest type: sankey). At intermediate nodes reconcile inflow/outflow, including measured loss, exit or stock-change endpoints | Never invent links from node totals or compare different cohorts as one flow. If only routes are known use a flow; if the goal is signed arithmetic, use a waterfall. |
+| Explain components of change | Waterfall for a common-unit start/end bridge with signed contributions | Contributions must sum to change; label documented residuals, base and rounding. |
+
+**Motion.** Keep captions, values, units and axes static. Guide attention with a highlight, halo, trace overlay or underline. Do not animate data to a false intermediate value or make partial-width Sankey links appear to be alternative flows. Encode direction and series with more than color. Test the final page in monochrome and on a phone.
+
+**Renderer choice.** Native blocks cover bars, linear flow, simple two-column relation graphs and two-stage Sankeys; see the manifest contract before authoring. For line, intervals, scatter, branching flow, multistage Sankey or proof maps beyond that contract, draw a faithful standalone SVG or use an editable browser composition. Keep the dataset and drawing source with the manifest, overlay any motion inside its chart panel, and retain the still and exact 15s fixed-frame geometry. If a chart is built from published pixels instead of underlying data, retain the original figure/page citation and label any digitized values as approximate.
+
+**References.** [Heer & Bostock's graphical-perception experiments](https://hci.stanford.edu/publications/2010/crowd-perception/heer-chi2010.pdf) support common-position comparisons when precision matters. [FT Visual Vocabulary (GitHub)](https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary) supplies a task taxonomy. [d3-sankey (GitHub)](https://github.com/d3/d3-sankey) describes directed acyclic flow layouts and value-based widths; reconcile source data independently. [Paper2Video (GitHub)](https://github.com/Lunamos/paper2video) separates evidence, story planning, animations and QA; apply that separation inside one fixed page. See [rendering](rendering.md) for native support and [prior art](prior-art.md) for alternate renderers.

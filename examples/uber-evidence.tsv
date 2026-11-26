@@ -1,0 +1,6 @@
+Claim	Source section	Scope	Kind
+5,000+ skills; 100万+ invocations	Skills at Enterprise Scale	Marketplace growth about one year; invocations in one month	Reported
+5/80/15% eval split	What an Eval Suite Looks Like	Design guidance, not observed shares	Reported
+87%; 1.13× calls; 6× errors; 1.31× time	Skill Efficiency	One warehouse-query ablation; all three ratios use with-Skill group as 1	Reported and normalized
+−46%; −32%; first week no drop	Efficiency Levers	Separate tracing, search and deployment examples	Reported
+50,000–70,000 tokens	Code Mode	Uber's preloaded tools configuration, not an estimate for every client	Reported
